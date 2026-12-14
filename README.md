@@ -8,14 +8,11 @@ Solana Daily Pulse presents a Solana market recap from CoinGecko data, served fr
 
 Live: https://pulse.onesolusi.com/
 
-## Run it
+## Try it
 
-1. Copy `.env.example` to `.env` and set `COINGECKO_API_KEY` (Analyst plan key — never commit the real key).
-2. `npm start`
+Open the live demo: https://pulse.onesolusi.com/
 
-Run tests with `npm test`.
-
-The API key is used server-side only, through the deployed PHP/cPanel proxy. The frontend never calls CoinGecko directly. (Local run commands above are for the Node development copy; the deployed live version does not use serverless functions.)
+This repository holds the project documentation, demo script, and final screenshots. The deployed MVP runs server-side: a PHP/cPanel proxy holds the CoinGecko API key, calls the CoinGecko API, and serves the recap from a short-lived server cache. The frontend never calls CoinGecko directly, and no API key is committed to this repository (`.env.example` shows the variable name only).
 
 ## Data used
 
