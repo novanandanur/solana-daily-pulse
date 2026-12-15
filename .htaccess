@@ -1,0 +1,16 @@
+# Solana Daily Pulse — cPanel subdomain docroot
+Options -Indexes
+DirectoryIndex index.html
+
+# The frontend calls api/pulse; route it to the PHP proxy.
+# If hosting rejects mod_rewrite (HTTP 500), remove the two Rewrite* lines
+# below — the frontend automatically falls back to api/pulse.php.
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^api/pulse$ api/pulse.php [L]
+</IfModule>
+
+# Never serve configuration/env files if any end up in the docroot.
+<FilesMatch "(^|\.)(env|ini)$|config\.php$">
+  Require all denied
+</FilesMatch>

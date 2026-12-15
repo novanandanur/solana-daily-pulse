@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Solana Daily Pulse</title>
+  <link rel="stylesheet" href="styles.css?v=20261209-1138">
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">LONG TAIL · ANALYTICS, DATA &amp; MEDIA</p>
+      <h1>Solana Daily Pulse</h1>
+      <p>A daily Solana market recap — read it in 2 minutes, share it in one click.</p>
+      <div id="status" class="status">Loading data…</div>
+    </header>
+
+    <section class="block" aria-labelledby="block1">
+      <h2 id="block1">1 · Latest numbers</h2>
+      <div id="today"></div>
+      <div id="chart" class="chart" aria-label="SOL 7-day chart"></div>
+    </section>
+
+    <section class="block" aria-labelledby="block2">
+      <h2 id="block2">2 · What's moving</h2>
+      <p class="sub" id="movers-label"></p>
+      <div class="grid">
+        <article><h3>Top gainers · 24h</h3><div id="gainers"></div></article>
+        <article><h3>Top losers · 24h</h3><div id="losers"></div></article>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="block3">
+      <h2 id="block3">3 · What's new</h2>
+      <p class="sub" id="pools-label"></p>
+      <div id="pools"></div>
+    </section>
+
+    <section class="block" aria-labelledby="block4">
+      <h2 id="block4">4 · Solana ecosystem aggregate + global category context</h2>
+      <div id="category"></div>
+    </section>
+
+    <section class="block" aria-labelledby="block5">
+      <h2 id="block5">5 · One insight</h2>
+      <p id="insight" class="insight"></p>
+      <p class="sub" id="insight-asof"></p>
+    </section>
+
+    <section class="recap" aria-labelledby="share-card-heading">
+      <h2 id="share-card-heading">Share card</h2>
+      <canvas id="share-card" width="1200" height="630"></canvas>
+      <div class="actions">
+        <button id="download-card" type="button">Download PNG card</button>
+        <button id="share-card-btn" type="button">Share</button>
+      </div>
+      <h3>Copy-ready recap draft</h3>
+      <textarea id="recap" rows="10" readonly></textarea>
+      <button id="copy" type="button">Copy recap</button>
+    </section>
+
+    <footer>
+      <p id="method"></p>
+      <p><a href="https://www.coingecko.com/en/api" rel="noreferrer">Data by CoinGecko API</a></p>
+    </footer>
+  </main>
+  <script src="app.js?v=20261209-1138" defer></script>
+</body>
+</html>
