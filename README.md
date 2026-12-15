@@ -12,7 +12,7 @@ Live: https://pulse.onesolusi.com/
 
 Open the live demo: https://pulse.onesolusi.com/
 
-This repository holds the project documentation, demo script, and final screenshots. The deployed MVP runs server-side: a PHP/cPanel proxy holds the CoinGecko API key, calls the CoinGecko API, and serves the recap from a short-lived server cache. The frontend never calls CoinGecko directly, and no API key is committed to this repository (`.env.example` shows the variable name only).
+This repository holds the MVP source (`index.html`, `app.js`, `styles.css`, `api/pulse.php`, `.htaccess`), the deployment guide (`DEPLOY-CPANEL.md`), the project documentation, demo script, and final screenshots. To run or deploy it, follow `DEPLOY-CPANEL.md`: put the static files and `api/pulse.php` in a PHP web docroot, copy `solana-daily-pulse-config.example.php` outside the docroot as `solana-daily-pulse-config.php`, and fill in your own CoinGecko key there (or set the same names as server environment variables). The PHP proxy holds the key server-side, calls the CoinGecko API, and serves the recap from a short-lived server cache. The frontend never calls CoinGecko directly, and no real API key or real config is committed to this repository — the example files show variable names only, and `.env.example` is not read automatically by `api/pulse.php`.
 
 ## Data used
 
